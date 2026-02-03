@@ -1,1 +1,2 @@
-asds
+created feature 1
+feature 1: work
