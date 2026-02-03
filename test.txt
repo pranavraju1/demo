@@ -1,2 +1,3 @@
 created feature 1
 feature 1: work
+feature 2: work
